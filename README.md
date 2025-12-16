@@ -1,5 +1,7 @@
 # Hackintosh, Asus TUF B560M-Plus, Intel Core i9 11900K, AMD RX 6800 XT
 
+<img width="2356" height="1395" alt="Geekbench - Benchmark Results" src="https://github.com/user-attachments/assets/c62e3f03-0adc-4ab2-a395-f383ba1f4098" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Sequoia (15.7.3)
